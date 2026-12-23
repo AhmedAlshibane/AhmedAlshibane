@@ -34,6 +34,10 @@ An Arabic-first platform under development for business messaging and customer c
 
 These links point to submitted pull requests; submission does not imply maintainer acceptance.
 
+## Practical code samples
+
+- [Signed webhook validation — Python](samples/webhook-validation/README.md): AI-assisted standalone demonstration of HMAC-SHA256 verification and event validation. Six local unit tests passed; no external dependencies.
+
 ## Technical toolkit
 
 `Python` · `TypeScript` · `Dart` · `Flutter` · `REST APIs` · `Webhooks` · `Git` · `Automated testing`
