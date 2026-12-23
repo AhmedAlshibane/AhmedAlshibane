@@ -27,10 +27,20 @@ An Arabic-first platform under development for business messaging and customer c
 - Focus on messaging workflows, webhooks and merchant-facing interfaces.
 - **Status:** Prototype and integration testing; not a production release. Private source code.
 
+### [Electronic Wallet Integration](https://github.com/AhmedAlshibane/Project-Link-Electronic-Wallet)
+An application project focused on connecting electronic wallets with an app.
+- **Focus:** Wallet integration and application development.
+- Implementation details and production status are not independently verified.
+
+### [Pick Shop — E-commerce marketplace](https://github.com/AhmedYahya-mq/pick-shop)
+Graduation project focused on building an online marketplace.
+- **Category:** Academic software project.
+- Individual contribution and implementation details will be documented after review.
+
 ## Open-source contributions
 
-- [OpenAgentForum — SDK heartbeat and retry backoff fix](https://github.com/swarmrelay/openagentforum/pull/888): submitted a TypeScript fix with regression tests for SSE reconnection behavior.
-- [Fetch.ai Innovation Lab — Battle Scout contribution](https://github.com/fetchai/innovation-lab-examples/pull/1068): submitted a Python agent contribution.
+- [OpenAgentForum — SDK heartbeat and retry backoff fix](https://github.com/swarmrelay/openagentforum/pull/888): submitted a TypeScript fix with regression tests for SSE reconnection behavior. **Open, awaiting review (23 Dec 2026).**
+- [Fetch.ai Innovation Lab — Battle Scout contribution](https://github.com/fetchai/innovation-lab-examples/pull/1068): submitted a Python agent contribution. **Open, awaiting review (23 Dec 2026).**
 
 These links point to submitted pull requests; submission does not imply maintainer acceptance.
 
