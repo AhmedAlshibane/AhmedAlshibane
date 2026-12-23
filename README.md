@@ -15,6 +15,13 @@
 
 ## Selected projects
 
+| | |
+|---|---|
+| [![AutoSend project cover](assets/autosend-cover.svg)](projects/autosend.md) | [![NASAQ project cover](assets/nasaq-cover.svg)](projects/nasaq.md) |
+| [![Wallet project cover](assets/wallet-cover.svg)](https://github.com/AhmedAlshibane/Project-Link-Electronic-Wallet) | [![Pick Shop project cover](assets/pickshop-cover.svg)](https://github.com/AhmedYahya-mq/pick-shop) |
+
+*Conceptual project covers, not application screenshots.*
+
 ### [AutoSend — Business automation system](projects/autosend.md)
 A multi-component system for notification processing, network management and automated workflows.
 - Flutter mobile application, Android management application and backend services.
