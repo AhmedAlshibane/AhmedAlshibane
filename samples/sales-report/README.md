@@ -4,4 +4,4 @@ AI-assisted standalone Python sample. Aggregates CSV transaction amounts by curr
 
 Run from this directory: `python -m unittest -v`.
 
-This is a demonstration, not an accounting system. No external dependencies. Equivalent local checks passed; the exact repository test suite has not yet been run.
+This is a demonstration, not an accounting system. No external dependencies. All four published tests passed in GitHub Actions.
