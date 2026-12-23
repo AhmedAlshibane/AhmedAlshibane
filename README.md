@@ -36,7 +36,10 @@ These links point to submitted pull requests; submission does not imply maintain
 
 ## Practical code samples
 
-- [Signed webhook validation — Python](samples/webhook-validation/README.md): AI-assisted standalone demonstration of HMAC-SHA256 verification and event validation. Six local unit tests passed; no external dependencies.
+- [Signed webhook validation — Python](samples/webhook-validation/README.md): AI-assisted standalone demonstration of HMAC-SHA256 verification and event validation. Six test scenarios are included; equivalent local checks passed.
+
+- [Sales report automation — Python](samples/sales-report/README.md): currency-separated CSV totals and duplicate detection.
+- [API pagination — Python](samples/api-pagination/README.md): bounded cursor pagination with mock responses.
 
 ## Technical toolkit
 
