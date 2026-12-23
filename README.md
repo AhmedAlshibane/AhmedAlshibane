@@ -1,16 +1,51 @@
-## Hi there 👋
+<h1 align="center">Ahmed Alshibani</h1>
+<p align="center"><strong>Software Developer · API Integration · AI & Workflow Automation</strong></p>
+<p align="center">Available for remote freelance projects and technical collaboration</p>
 
-<!--
-**AhmedAlshibane/AhmedAlshibane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## How I can help
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Service | Deliverables |
+| --- | --- |
+| API integrations | REST APIs, webhooks, system connectivity |
+| Workflow automation | Business processes, notifications and data processing |
+| Application development | Flutter mobile apps and backend integrations |
+| Software quality | Bug fixes, regression tests and technical reviews |
+
+## Selected projects
+
+### AutoSend — Business automation system
+A multi-component system for notification processing, network management and automated workflows.
+- Flutter mobile application, Android management application and backend services.
+- Focus on reliable event processing, access control and testing.
+- **Status:** In development and QA. Private source code.
+
+### NASAQ Solutions — Conversational commerce
+An Arabic-first platform under development for business messaging and customer communication.
+- Instagram and WhatsApp integration prototypes.
+- Focus on messaging workflows, webhooks and merchant-facing interfaces.
+- **Status:** Prototype and integration testing; not a production release. Private source code.
+
+## Open-source contributions
+
+- [OpenAgentForum — SDK heartbeat and retry backoff fix](https://github.com/swarmrelay/openagentforum/pull/888): submitted a TypeScript fix with regression tests for SSE reconnection behavior.
+- [Fetch.ai Innovation Lab — Battle Scout contribution](https://github.com/fetchai/innovation-lab-examples/pull/1068): submitted a Python agent contribution.
+
+These links point to submitted pull requests; submission does not imply maintainer acceptance.
+
+## Technical toolkit
+
+`Python` · `TypeScript` · `Dart` · `Flutter` · `REST APIs` · `Webhooks` · `Git` · `Automated testing`
+
+## Let's work together
+
+Available for clearly scoped freelance tasks, API integrations, automation projects and software fixes. Scope, pricing and delivery milestones are agreed before work begins.
+
+Based in Yemen · Available remotely worldwide.
+
+Contact: [Email me](mailto:alshibane8085@gmail.com)
+
+---
+
+<p align="center">Practical software. Reliable integrations. Clear communication.</p>
