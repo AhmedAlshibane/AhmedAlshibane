@@ -1,4 +1,4 @@
-<h1 align="center">Ahmed Alshibani</h1>
+<p align="center"><img src="assets/banner.svg" alt="Ahmed Alshibani — Software Development and Automation" width="100%"></p>
 <p align="center"><strong>Software Developer · API Integration · AI & Workflow Automation</strong></p>
 <p align="center">Available for remote freelance projects and technical collaboration</p>
 
@@ -15,13 +15,13 @@
 
 ## Selected projects
 
-### AutoSend — Business automation system
+### [AutoSend — Business automation system](projects/autosend.md)
 A multi-component system for notification processing, network management and automated workflows.
 - Flutter mobile application, Android management application and backend services.
 - Focus on reliable event processing, access control and testing.
 - **Status:** In development and QA. Private source code.
 
-### NASAQ Solutions — Conversational commerce
+### [NASAQ Solutions — Conversational commerce](projects/nasaq.md)
 An Arabic-first platform under development for business messaging and customer communication.
 - Instagram and WhatsApp integration prototypes.
 - Focus on messaging workflows, webhooks and merchant-facing interfaces.
