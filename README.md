@@ -72,6 +72,21 @@ All 14 published unit tests passed in [GitHub Actions](https://github.com/AhmedA
 
 23 editable bilingual (English/Arabic) test scenarios, test run and defect records, a release decision template, and a fictional worked example. AI-assisted documentation for small software and QA teams; not a certification or guarantee of a bug-free release.
 
+## Small paid starter tasks
+
+Indicative, non-binding prices for a single well-defined ticket:
+
+| Starter | What you receive | Indicative price |
+| --- | --- | ---: |
+| CSV data cleanup | One small CSV, duplicate and invalid-row checks, cleaned output and a short summary ([sample](samples/sales-report/README.md)) | from $5 |
+| API/webhook helper | One bounded validation or pagination component, synthetic test input, tests and short handoff ([webhook sample](samples/webhook-validation/README.md), [API sample](samples/api-pagination/README.md)) | from $10 |
+| Release/QA review | One agreed workflow, reproducible defect notes and a prioritized checklist | from $5 |
+| Responsive web component | One HTML/CSS component from an approved brief, mobile/desktop checks and source handoff | from $10 |
+
+Agency overflow and white-label collaboration are welcome for small, paid assignments. AI-assisted work is disclosed and reviewed; client approval, confidentiality, scope, acceptance and secure payment are agreed before custom work starts. No production accounts or real customer data are needed for an initial discussion.
+
+To enquire, [email a brief](mailto:alshibane8085@gmail.com?subject=Paid%20starter%20project&body=Brief%3A%0ABudget%3A%0ATarget%20delivery%3A) with the task, budget and target date. English or Arabic.
+
 ## Let's work together
 
 Available for clearly scoped freelance tasks, API integrations, automation projects and software fixes. Scope, pricing and delivery milestones are agreed before work begins.
