@@ -70,6 +70,8 @@ All 14 published unit tests passed in [GitHub Actions](https://github.com/AhmedA
 
 [Release Proof Kit – Software QA & Release Readiness Templates](https://assetalley.io/assets/mkt_asset_272b37c41df7427fa762366ac7605560) — **$6** on AssetAlley.
 
+For customers in Yemen: [the same kit on دفتر رقمي (Zeddna)](https://daftar-digital.zeddna.com/products/178) — **$6**, direct bank transfer via Al-Kuraimi, with file access after payment confirmation.
+
 23 editable bilingual (English/Arabic) test scenarios, test run and defect records, a release decision template, and a fictional worked example. AI-assisted documentation for small software and QA teams; not a certification or guarantee of a bug-free release.
 
 ## Arabic commerce spreadsheet | دفتر رقمي
