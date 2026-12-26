@@ -72,6 +72,12 @@ All 14 published unit tests passed in [GitHub Actions](https://github.com/AhmedA
 
 23 editable bilingual (English/Arabic) test scenarios, test run and defect records, a release decision template, and a fictional worked example. AI-assisted documentation for small software and QA teams; not a certification or guarantee of a bug-free release.
 
+## Arabic commerce spreadsheet | دفتر رقمي
+
+[WhatsApp Order & Payment Reconciliation — Arabic Excel template](https://daftar-digital.zeddna.com/products/177) — **$3** on our Yemen-based digital storefront, with direct bank transfer via Al-Kuraimi.
+
+Four editable sheets for small shops: orders, payment movements, confirmed receipts, outstanding balances and duplicate-reference checks. Manual workbook with fictional examples; no bank integration or automatic verification. Licensed for personal and internal business use, not resale.
+
 ## Small paid starter tasks
 
 Indicative, non-binding prices for a single well-defined ticket:
