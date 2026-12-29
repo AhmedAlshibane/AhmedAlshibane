@@ -74,6 +74,8 @@ For customers in Yemen: [the same kit on دفتر رقمي (Zeddna)](https://daf
 
 23 editable bilingual (English/Arabic) test scenarios, test run and defect records, a release decision template, and a fictional worked example. AI-assisted documentation for small software and QA teams; not a certification or guarantee of a bug-free release.
 
+**Global product inquiries:** [Browse Daftar Studio](https://daftar-studio-global.netlify.app/) and [ask about Release Proof Kit availability](https://daftar-studio-global.netlify.app/inquire/?product=T05). The inquiry form accepts a product selection and reply email only; it is not a checkout, payment or purchase commitment.
+
 ## Arabic commerce spreadsheet | دفتر رقمي
 
 [WhatsApp Order & Payment Reconciliation — Arabic Excel template](https://daftar-digital.zeddna.com/products/177) — **$3** on our Yemen-based digital storefront, with direct bank transfer via Al-Kuraimi.
