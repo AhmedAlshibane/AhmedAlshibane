@@ -74,7 +74,7 @@ For customers in Yemen: [the same kit on دفتر رقمي (Zeddna)](https://daf
 
 23 editable bilingual (English/Arabic) test scenarios, test run and defect records, a release decision template, and a fictional worked example. AI-assisted documentation for small software and QA teams; not a certification or guarantee of a bug-free release.
 
-**Global product inquiries:** [Browse Daftar Studio](https://daftar-studio-global.netlify.app/) and [ask about Release Proof Kit availability](https://daftar-studio-global.netlify.app/inquire/?product=T05). The inquiry form accepts a product selection and reply email only; it is not a checkout, payment or purchase commitment.
+**Buy online:** [Release Proof Kit on Getly — $6](https://www.getly.store/product/release-proof-kit-software-qa-and-release-checklist-markdown) with automatic file access after successful payment. [Browse all seven available digital products on Daftar Studio](https://daftar-studio-global.netlify.app/) or [shop directly on Getly](https://www.getly.store/store/daftar-studio-my8qxrn0?sref=daftar-studio-my8qxrn0). Getly handles payment and delivery for these seven products; the other catalog resources are previews only.
 
 ## Arabic commerce spreadsheet | دفتر رقمي
 
