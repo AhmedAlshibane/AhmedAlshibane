@@ -93,6 +93,20 @@ Indicative, non-binding prices for a single well-defined ticket:
 | Release/QA review | One agreed workflow, reproducible defect notes and a prioritized checklist | from $5 |
 | Responsive web component | One HTML/CSS component from an approved brief, mobile/desktop checks and source handoff | from $10 |
 
+### Direct service requests on Shogol (Arabic / Gulf clients)
+
+These are small paid services, not job vacancies. The existing listings retain their original prices and scope:
+
+| Service | Deliverable | Starting price |
+| --- | --- | ---: |
+| [Excel / CSV cleanup](https://shogol.sa/ad/1710) | One file up to 500 rows and 10 columns; structured output and change summary ([code sample](samples/sales-report/README.md)) | 20 SAR |
+| [API / webhook helper](https://shogol.sa/ad/1711) | One scoped script, README and synthetic-input tests ([webhook sample](samples/webhook-validation/README.md), [API sample](samples/api-pagination/README.md)) | 40 SAR |
+| [Website QA report](https://shogol.sa/ad/1712) | One authorized page or route; browser checks, reproducible findings and priorities ([related release QA resource](https://www.getly.store/product/release-proof-kit-software-qa-and-release-checklist-markdown)) | 20 SAR |
+
+Each is scoped for a one-day delivery after written agreement, funding and a lawful payment arrangement. For a small photo-to-video edit, one-language CV document, or a batch of social post designs and captions, [send a brief](mailto:alshibane8085@gmail.com?subject=Paid%20starter%20project) for a separate non-binding quote. Own-project and academic material is illustrative; no claim of previous paid customer projects.
+
+**لشراء خدمة:** افتح أحد الإعلانات الثلاثة أعلاه على شُغل، وأرسل وصف المهمة والميزانية والموعد المطلوب. لا يبدأ التنفيذ قبل الاتفاق والتمويل.
+
 Agency overflow and white-label collaboration are welcome for small, paid assignments. AI-assisted work is disclosed and reviewed; client approval, confidentiality, scope, acceptance and secure payment are agreed before custom work starts. No production accounts or real customer data are needed for an initial discussion.
 
 To enquire, [email a brief](mailto:alshibane8085@gmail.com?subject=Paid%20starter%20project&body=Brief%3A%0ABudget%3A%0ATarget%20delivery%3A) with the task, budget and target date. English or Arabic.
